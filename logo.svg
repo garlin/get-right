@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Get Right logo">
+  <rect width="512" height="512" rx="112" fill="#0d0d0f"/>
+  <!-- Outer precision ring arc -->
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#26262b" stroke-width="18"/>
+  <path d="M 256 88 A 168 168 0 1 1 105 330" fill="none" stroke="#f4f4f5" stroke-width="18" stroke-linecap="round"/>
+  <!-- Ascending 3-bar MCT cycle mark -->
+  <rect x="176" y="284" width="38" height="72" rx="8" fill="#a1a1aa"/>
+  <rect x="237" y="226" width="38" height="130" rx="8" fill="#f4f4f5"/>
+  <rect x="298" y="164" width="38" height="192" rx="8" fill="#22c55e"/>
+  <!-- Pulse / peak dot -->
+  <circle cx="105" cy="330" r="14" fill="#22c55e"/>
+</svg>
